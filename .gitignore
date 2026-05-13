@@ -1,0 +1,14 @@
+# Environment variables
+.env
+
+# Python virtual environment
+venv/
+
+# IDE and OS files
+.vscode/
+__pycache__/
+.DS_Store
+*.db
+*.sqlite
+uploads/
+static/logos/
